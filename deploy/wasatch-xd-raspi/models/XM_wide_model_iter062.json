@@ -1,0 +1,7 @@
+{
+    "label": "Fingerprint",
+    "order": 1,
+    "input_must_be_normalized": true,
+	"is_wide": true,
+    "target_spectrometer_families": ["XM", "XS", "XL"]
+}

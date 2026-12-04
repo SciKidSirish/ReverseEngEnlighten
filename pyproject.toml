@@ -1,0 +1,26 @@
+[build-system]
+requires = ["hatchling>=1.26"]
+build-backend = "hatchling.build"
+
+[project]
+name = "wasatch-xd-standalone"
+version = "0.1.0"
+description = "GUI-free wrapper around Wasatch Photonics ENLIGHTEN XD processing"
+readme = "README.md"
+requires-python = ">=3.11,<3.15"
+license = { text = "MIT (wrapper and vendored ENLIGHTEN source only; model license is unconfirmed)" }
+dependencies = [
+  "ai-edge-litert>=2.1",
+  "numpy>=2",
+  "scipy>=1.14",
+]
+
+[project.scripts]
+wasatch-xd = "wasatch_xd.cli:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/wasatch_xd"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+

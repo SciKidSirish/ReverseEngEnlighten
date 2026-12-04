@@ -1,0 +1,16 @@
+# Exact environment used for the 2026-11-22 parity run on CPython 3.13.15.
+ai-edge-litert==2.4.0
+backports.strenum==1.2.8
+colorama==0.4.6
+flatbuffers==25.12.19
+iniconfig==2.3.1
+ml_dtypes==0.7.0
+numpy==2.5.5
+packaging==26.3
+pluggy==1.7.0
+protobuf==7.36.2
+Pygments==2.21.0
+pytest==9.2.0
+scipy==1.18.1
+tqdm==4.70.1
+typing_extensions==4.16.0

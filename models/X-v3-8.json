@@ -1,0 +1,6 @@
+{
+    "label": "Functional",
+    "order": 2,
+    "input_must_be_normalized": true,
+    "target_spectrometer_families": ["X", "XL"]
+}

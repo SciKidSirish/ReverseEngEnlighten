@@ -1,0 +1,40 @@
+{
+  "algorithm": "Wasatch Photonics ENLIGHTEN XD (formerly DALAI)",
+  "enlighten_commit": "b7ca3fceacead80e2c4c01b9341976357b41e695",
+  "model_name": "XM_wide_model_iter062",
+  "model_label": "Fingerprint",
+  "model_sha256": "bc37b9b80724a4e364fbc97694b010799489e225641207ad8e0b23ae9d84885b",
+  "config_sha256": "b85ba6a70dba7ca3baea7615079eca367157df1870508713cedf4cab6afccf73",
+  "target_spectrometer_families": [
+    "XM",
+    "XS",
+    "XL"
+  ],
+  "preprocessor": "prep_spectra_XM.clean_spectrum",
+  "input_must_be_normalized": true,
+  "is_wide": true,
+  "model_input_shape": [
+    1,
+    2284,
+    1
+  ],
+  "model_output_shape": [
+    1,
+    2004,
+    1
+  ],
+  "input_points": 2002,
+  "input_wavenumber_range_cm-1": [
+    302.0,
+    2303.0
+  ],
+  "output_points": 2002,
+  "output_wavenumber_range_cm-1": [
+    302.0,
+    2303.0
+  ],
+  "deconvoluted": false,
+  "avg_resolution": null,
+  "left_trim_cm": null,
+  "right_trim_cm": null
+}
